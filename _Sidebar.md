@@ -1,4 +1,4 @@
-## [Diary Wiki](https://github.com/RebelCodecom/diary-interface/wiki)
+## [Home](https://github.com/RebelCodecom/diary-interface/wiki)
 
 ### Concepts
 * [Diary](https://github.com/RebelCodecom/diary-interface/wiki/Diary)
