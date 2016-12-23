@@ -2,13 +2,7 @@ The `diary-interface` repository consists of the base interfaces used in Diary t
 
 ## Installation
 
-There is currently no Packagist listing for this repository, so you will be required to add the repository to your `composer.json` file.
-
-```
-composer config repositories.diary vcs https://github.com/RebelCodecom/diary-interface
-```
-
-Then simply install the package as a dependency.
+Simply install the package as a dependency using Composer.
 
 ```
 composer require rebelcode/diary-interface
