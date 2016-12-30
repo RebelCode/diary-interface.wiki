@@ -1,4 +1,4 @@
-A [`BookingCondition`][1] represents a boolean expression that serves as a query condition for a bookings query.
+A `BookingCondition` represents a boolean expression that serves as a query condition for a bookings query.
 
 ## Purpose
 
